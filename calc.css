@@ -1,0 +1,104 @@
+*{
+    margin: 0;
+    padding:0;
+    box-sizing: border-box ;
+}
+
+html ,body{
+    height: 100%;
+    background-color: rgb(225, 227, 216);
+    border: 1px solid black;
+   
+}
+
+
+#calc{
+    height: 100%;
+    /* border: 1px solid white; */
+    
+}
+.res-sc{
+    display: flex;
+    justify-content: end;
+    align-items: end;
+   
+    /* border: 1px solid red;   */
+    height: 30%;
+    background-color: rgb(28, 28, 28);
+    /* border-bottom: 1px solid white; */
+}
+.res-sc p{
+      width: 100%;
+ /* border: 1px solid crimson; */
+    height: 35%;
+    text-align: right;
+    display: flex;
+   }
+.res-sc p input{
+    border: none;
+   background-color: rgb(28, 28, 28);
+   padding: 5px;
+    color: white;
+    width: 100%;
+    text-align: right;
+    font-size: 2.8rem;
+    outline: none;
+  }
+.keys-sc{
+    padding: 5px;
+    display: grid;
+    /* grid-template-columns: auto auto auto auto; */
+    grid-template-columns: repeat(4,1fr);
+    grid-template-rows: auto auto auto auto;
+    gap: 10px;
+    /* border: 1px solid red; */
+    height: 70%;
+    background-color: rgb(28, 28, 28);
+    color: white;
+}
+.key{
+    display: flex;
+    align-items:center;
+    justify-content: center;
+    font-family: Arial, Helvetica, sans-serif;
+        /* border: 1px solid gold; */
+    border-radius: 50%;
+    font-size: 1.8rem;
+    background-color: rgb(80, 80, 80);
+    filter: brightness(1.2);
+}
+.key:hover{
+    filter: brightness(1.4);
+}
+.key17{
+    grid-column-start: 1;
+    grid-column-end: 3;
+    border-radius: 50px 50px 50px 50px;
+   }
+.orange{
+    background-color: #ff9500;
+}
+.white{
+    background-color: rgb(212, 212, 212);
+    color: black;
+}
+#cross{
+    background-image: url(cancel_10356316.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+
+}
+
+
+@media (min-width:400px) {
+    body{
+    /* border: 1px solid gold; */
+    display: flex;
+    justify-content: center;
+}
+
+#calc{
+    width: 400px;
+}
+}
